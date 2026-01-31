@@ -1,0 +1,30 @@
+:root {
+  --background: #fdfdfd;
+  --foreground: #171717;
+  --primary: #FF9933; /* Saffron */
+  --secondary: #138808; /* Green */
+  --accent: #000088; /* Chakra Blue */
+  --text-muted: #666666;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+  padding: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
